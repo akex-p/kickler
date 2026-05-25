@@ -1,0 +1,23 @@
+[gd_scene load_steps=6 format=3 uid="uid://bl1k3cepclvy"]
+
+[ext_resource type="PackedScene" uid="uid://mn32rpvd14df" path="res://import/street/Street.glb" id="1_6oj51"]
+[ext_resource type="PackedScene" uid="uid://1x3ulxujk7h8" path="res://import/street/StreetCorner.glb" id="2_wdt6f"]
+[ext_resource type="PackedScene" uid="uid://dlfbvjc06wmph" path="res://import/street/StreetEnd.glb" id="3_iyabg"]
+[ext_resource type="PackedScene" uid="uid://byedmhsjykkbo" path="res://import/street/StreetT.glb" id="4_pdmtm"]
+[ext_resource type="PackedScene" uid="uid://cewsf85w0a1ch" path="res://import/street/StreetX.glb" id="5_1lptb"]
+
+[node name="StreetLibrary" type="Node3D"]
+
+[node name="Street" parent="." instance=ExtResource("1_6oj51")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="StreetCorner" parent="." instance=ExtResource("2_wdt6f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 0)
+
+[node name="StreetEnd" parent="." instance=ExtResource("3_iyabg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 0)
+
+[node name="StreetT" parent="." instance=ExtResource("4_pdmtm")]
+
+[node name="StreetX" parent="." instance=ExtResource("5_1lptb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 0)
